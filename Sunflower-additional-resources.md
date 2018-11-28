@@ -4,3 +4,4 @@
 ## Community contributions
 
 * [Sample Pull Request #218](https://github.com/googlesamples/android-sunflower/pull/218) by [jmfayard](https://github.com/jmfayard) demonstrating writing Gradle builds in Kotlin
+* [Adding Kotlin coroutines (#235)](https://github.com/googlesamples/android-sunflower/pull/235) by [ChrisDEV](https://github.com/XinyueZ)
