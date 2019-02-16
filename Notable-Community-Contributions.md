@@ -2,4 +2,5 @@
 * [Adding Kotlin coroutines (#235)](https://github.com/googlesamples/android-sunflower/pull/235) by [ChrisDEV](https://github.com/XinyueZ)
 
 String resource translations
+* [German](https://github.com/googlesamples/android-sunflower/pull/337) by [ChrisDEV](https://github.com/XinyueZ)
 * [Japanese](https://github.com/googlesamples/android-sunflower/issues/322) by [ChrisDEV](https://github.com/XinyueZ)
