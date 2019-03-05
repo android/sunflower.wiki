@@ -3,4 +3,5 @@
 
 String resource translations
 * [German](https://github.com/googlesamples/android-sunflower/pull/337) by [ChrisDEV](https://github.com/XinyueZ)
+* [Italian](https://github.com/googlesamples/android-sunflower/pull/341) by [pfmaggi](https://github.com/pfmaggi)
 * [Japanese](https://github.com/googlesamples/android-sunflower/issues/322) by [ChrisDEV](https://github.com/XinyueZ)
