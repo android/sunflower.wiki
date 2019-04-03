@@ -6,3 +6,6 @@ String resource translations
 * [German](https://github.com/googlesamples/android-sunflower/pull/337) by [ChrisDEV](https://github.com/XinyueZ)
 * [Italian](https://github.com/googlesamples/android-sunflower/pull/341) by [pfmaggi](https://github.com/pfmaggi)
 * [Japanese](https://github.com/googlesamples/android-sunflower/issues/322) by [ChrisDEV](https://github.com/XinyueZ)
+
+Java implementation
+* [android-sunflower-java](https://github.com/hatewx/android-sunflower-java) by [hatewx](https://github.com/hatewx).  Note that this is a third party implementation and not maintained by Google.
