@@ -6,7 +6,7 @@ Many thanks to the community for providing these translations!  Please explore e
 * [French](https://github.com/googlesamples/android-sunflower/pull/354) by [SebastienFCT](https://github.com/SebastienFCT)
 * [German](https://github.com/googlesamples/android-sunflower/pull/337) by [ChrisDEV](https://github.com/XinyueZ)
 * [Italian](https://github.com/googlesamples/android-sunflower/pull/341) by [pfmaggi](https://github.com/pfmaggi)
-* [Japanese](https://github.com/googlesamples/android-sunflower/issues/322) by [ChrisDEV](https://github.com/XinyueZ)
+* [Japanese](https://github.com/googlesamples/android-sunflower/issues/322) by [ChrisDEV](https://github.com/XinyueZ) and [ishot-l](https://github.com/ishot-l)
 * [Spanish](https://github.com/android/sunflower/pull/495) by [VMadalin](https://github.com/VMadalin)
 * [Turkish](https://github.com/googlesamples/android-sunflower/pull/490) by [yusufzengin](https://github.com/yusufzengin) and [mustafayigitt](https://github.com/mustafayigitt)
 
