@@ -2,6 +2,7 @@
 
 Many thanks to the community for providing these translations!  Please explore each translation pull request to see the discussion and complete list of reviewers.
 
+* [Bengali](https://github.com/android/sunflower/pull/621) by [Hossain Khan](https://github.com/amardeshbd)
 * [Catalan](https://github.com/android/sunflower/pull/496) by [VMadalin](https://github.com/VMadalin)
 * [French](https://github.com/googlesamples/android-sunflower/pull/354) by [SebastienFCT](https://github.com/SebastienFCT)
 * [German](https://github.com/googlesamples/android-sunflower/pull/337) by [ChrisDEV](https://github.com/XinyueZ)
