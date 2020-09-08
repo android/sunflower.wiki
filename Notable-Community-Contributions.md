@@ -10,7 +10,7 @@ Many thanks to the community for providing these translations!  Please explore e
 * [Japanese](https://github.com/googlesamples/android-sunflower/issues/322) by [ChrisDEV](https://github.com/XinyueZ) and [ishot-l](https://github.com/ishot-l)
 * [Russian](https://github.com/android/sunflower/pull/597#pullrequestreview-422341787) by [IlyaPavlovskii](https://github.com/IlyaPavlovskii)
 * [Spanish](https://github.com/android/sunflower/pull/495) by [VMadalin](https://github.com/VMadalin)
-* Turkish by [yusufzengin](https://github.com/yusufzengin) ([#490](https://github.com/android/sunflower/pull/490)), [mustafayigitt](https://github.com/mustafayigitt), and [murattuzel](https://github.com/murattuzel) ([#646](https://github.com/android/sunflower/pull/646))
+* Turkish by [yusufzengin](https://github.com/yusufzengin) ([#490](https://github.com/android/sunflower/pull/490)), [mustafayigitt](https://github.com/mustafayigitt) ([#578](https://github.com/android/sunflower/pull/578)), and [murattuzel](https://github.com/murattuzel) ([#646](https://github.com/android/sunflower/pull/646))
 
 # Java implementation
 * [android-sunflower-java](https://github.com/hatewx/android-sunflower-java) by [hatewx](https://github.com/hatewx).  Note that this links to a third party implementation and is not maintained by Google.
